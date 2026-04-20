@@ -36,7 +36,7 @@ This project was originally developed as coursework by me and my group members. 
 
 Email is optional for local testing. If you want email-related features to work, create a local `.env` file and provide SMTP credentials. I used Mailtrap sandbox which is a good option for testing.
 
-## Note On Console Output
+## Extra Information
 
 Some console output in the login and forgot-password flow has been intentionally kept from the original assignment workflow. This was part of demonstrating that the flow worked during coursework, so it has not been fully removed in this version.
 
