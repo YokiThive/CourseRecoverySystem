@@ -38,9 +38,6 @@ Email is optional for local testing. If you want email-related features to work,
 
 ## Extra Information
 
-Some console output in the login and forgot-password flow has been intentionally kept from the original assignment workflow. This was part of demonstrating that the flow worked during coursework, so it has not been fully removed in this version.
-
-## Notes
-
+- Some console output in the login and forgot-password flow has been intentionally kept from the original assignment workflow. This was part of demonstrating that the flow worked during coursework, so it has not been fully removed in this version.
 - The included user accounts and stuudent data are fake demo.
 - This project is published as an academic portfolio piece, so the focus is on preserving the coursework implementation while making it usable for others.
