@@ -1,15 +1,7 @@
-import java.io.File;
-
-import com.itextpdf.kernel.geom.PageSize;
-
 import com.itextpdf.layout.Document;
 import com.itextpdf.layout.element.*;
 import com.itextpdf.layout.properties.TextAlignment;
 import com.itextpdf.layout.properties.UnitValue;
-
-import java.util.List;
-import java.util.Map;
-import java.util.function.Consumer;
 
 import com.itextpdf.io.image.ImageDataFactory;
 import com.itextpdf.layout.borders.Border;
